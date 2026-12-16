@@ -1,6 +1,6 @@
-# Data-Efficient Concept Learning via Semantic Informativeness
+# Semantic Informativeness Sampling for Data-Efficient Concept Learning
 
-This zip file contains the code for generating Description Logic (DL) learning problems using Informative, Random, and SSP
+This repository contains the code for generating Description Logic (DL) learning problems using Informative, Random, and SSP
 sampling strategies along with training and evaluating on neural concept learners **NCES** and **ROCES**.
 
 ## Datasets
